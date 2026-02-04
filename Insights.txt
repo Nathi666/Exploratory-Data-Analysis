@@ -1,0 +1,8 @@
+Insights On the Data Used in This task
+
+-Data consists of 150 samples with no missing values, with each specie being having 50.(setosa,vesircolor,virginica)
+-petal length and width have a strong bond or correlation with the correlation being  0.96.
+-petal length has a strong correlation to sepal length being 0.87.
+-Sepal length and width have a weaker correlation with other features.
+-petal measurements are more accurate in separating the species better compared to sepal measurements.
+-Therefore petal length and width are the best features that can be used to identify a specie of Iris.
